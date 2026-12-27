@@ -1,0 +1,2 @@
+# hisar-game
+Stratigic game 
